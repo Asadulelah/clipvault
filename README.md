@@ -2,6 +2,8 @@
 
 > **A modern, native clipboard manager for Windows.** Win+V on steroids — unlimited history, search, pinning, auto-paste, dark mode. No cloud, no accounts, no limits.
 
+<p align="center"><img src="docs/screenshot.png" alt="ClipVault's clipboard panel: a pinned command, then recent clips from a terminal, browser, code editor and design tool, each with its source app and age" width="360"></p>
+
 ---
 
 ## Why ClipVault?
@@ -176,7 +178,7 @@ Things on the table for v2:
 
 ## Built by
 
-[**Asadulelah**](https://github.com/Asadulelah) — framework designer + AI-leveraged builder. This entire app — from the Rust backend to the React frontend, from the SQLite schema to the Windows installer — was designed and built in a single intense development session using AI agentic tools as the pair programmer. The frameworks behind that workflow are documented across [my other repos](https://github.com/Asadulelah).
+Built by [Asadulelah](https://asadulelah.com). I build custom software and AI systems for businesses. More open source: [asadulelah.com/lab](https://asadulelah.com/lab). This entire app — from the Rust backend to the React frontend, from the SQLite schema to the Windows installer — was designed and built in a single intense development session using AI agentic tools as the pair programmer. The frameworks behind that workflow are documented across [my other repos](https://github.com/Asadulelah).
 
 ---
 
